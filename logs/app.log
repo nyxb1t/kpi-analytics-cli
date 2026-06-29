@@ -1,0 +1,8 @@
+29-06-2026 23:28:31 | INFO | KPI Analytics Application started.
+29-06-2026 23:28:47 | INFO | Query -> KPI='cell count', Technology='4g', Circle='asm'
+29-06-2026 23:28:47 | INFO | Result -> Value=0.0
+29-06-2026 23:28:57 | INFO | Query -> KPI='abd', Technology='bjdke', Circle='jl'
+29-06-2026 23:28:57 | WARNING | Invalid KPI entered.
+29-06-2026 23:28:57 | WARNING | Invalid Technology entered.
+29-06-2026 23:28:57 | WARNING | Invalid Circle entered.
+29-06-2026 23:29:09 | INFO | Application closed by user.
